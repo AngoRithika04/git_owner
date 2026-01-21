@@ -1,1 +1,2 @@
-I am of file 1.  hi hi 
+I am content of file 1.
+I am 2nd content of file1.
